@@ -213,18 +213,11 @@ See also
 
 :man:`ur`
 
+  Ur application store reference client.
+
 :man:`evm-contract-call`
 
-:man:`evm-contract-deployment-address`
-
-:man:`evm-contract-deployments-dir`
-
-:man:`evm-contract-deployment-networks`
-
-:man:`evm-contract-deployment-versions`
-
-:man:`evm-contracts-abi-get`
-
-:man:`evm-wallet`
+  EVM Toolchain contract caller, used to interact
+  with the contracts.
 
 .. include:: variables.rst
