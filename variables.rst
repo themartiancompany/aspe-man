@@ -2,20 +2,22 @@
 .. _aspe:
      insert.domain-here/aspe.html
 .. _pub:
-     https://themartiancompany.github.io/pub-man/pub.html
+     https://pub.man.humaninstrumentalityproject.org/pub.html
 .. _ur:
-     https://themartiancompany.github.io/ur-man/ur.html
+     https://ur.man.humaninstrumentalityproject.org/ur.html
 .. _evmfs:
-     https://themartiancompany.github.io/evmfs-man/evmfs.html
+     https://evmfs.man.humaninstrumentalityproject.org/evmfs.html
 .. _evm-gpg:
-     https://themartiancompany.github.io/evm-gnupg-man/evm-gpg.html
+     https://evm-gnupg.man.humaninstrumentalityproject.org/evm-gpg.html
 .. _evm-contract-call:
-     https://themartiancompany.github.io/evm-contracts-tools-man/evm-contract-call.html
+     https://evm-contracts-tools.man.humaninstrumentalityproject.org/evm-contract-call.html
 .. _Ur documentation:
-     https://themartiancompany.github.io/ur-docs
-.. _LibEVM library:
-     https://themartiancompany.github.io/libevm
-.. _Pub Github git source code repository:
-     https://github.com/themartiancompany/pub
+     https://ur.docs.humaninstrumentalityproject.org
+.. _LibEVM library documentation:
+     https://libevm.docs.humaninstrumentalityproject.org
+.. _Crash Bash library documentation:
+     https://crash-bash.docs.humaninstrumentalityproject.org
+.. _Aspe git source code repository mirror:
+     https://github.com/themartiancompany/aspe
 .. _Documentation authors:
      insert.domain.here/AUTHORS.html

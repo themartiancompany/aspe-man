@@ -213,9 +213,25 @@ See also
 
 :man:`ur`
 
-  Ur application store reference client.
+  Ur reference client program.
+
+
+:man:`pub`
+
+  Ur reference publishing tool program.
+
+:man:`libevm`
+
+  Library used by the program to interact
+  with EVM networks.
+
+:man:`libcrash-bash`
+
+  Library used to write the program.
+
 
 :man:`evm-contract-call`
+
 
   EVM Toolchain contract caller, used to interact
   with the contracts.

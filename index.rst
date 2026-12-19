@@ -71,32 +71,44 @@ See also
         used by the 'pub' to sign the recipes.
 
 
-.. [6]  `evm-contract-call`_
+.. [6]  `evm-wallet`_
+
+        Ethereum Virtual Machine (EVM) compatible
+        networks' cryptocurrency wallet, libEVM default.
+
+
+.. [7]  `evm-contract-call`_
 
         EVM Toolchain contract caller, used to interact
         with the programs
 
 
-.. [7]  `Ur documentation`_
+.. [8]  `Ur documentation`_
 
         Ur uncensorable and undeletable application store
         documentation.
 
 
-.. [8]  `LibEVM library`_
+.. [9]  `LibEVM library`_
 
-        The 'pub' program is written using the library's
-        functions.
+        The 'aspe' program uses it to interact with EVM
+        networks.
+
+.. [10]  `Crash Bash library documentation`_
+
+         The 'aspe' program is written using the library's
+         functions.
 
 
-.. [9]  `Pub Github git source code repository`_
+.. [11]  `Aspe Github git source code repository`_
 
-.. [10]  `Documentation authors`_
+
+.. [12]  `Documentation authors`_
 
 Bugs
 =======
 
-https://github.com/themartiancompany/pub/-/issues
+https://github.com/themartiancompany/aspe/-/issues
 
 
 Copyright

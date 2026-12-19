@@ -27,13 +27,18 @@
 # Ur application store `aspe` retrieval program manuals
 
 The [`aspe` Ur application store retrieval program](
-  https://github.com/themartiancompany/aspe)
+  https://aspe.humaninstrumentalityproject.org)
 manuals.
 
-You can browse the manuals in HTML on this
-repository's
+Manuals are published in HTML format on
+[`aspe.man.humaninstrumentalityproject.org`](
+  https://aspe.man.humaninstrumentalityproject.org);
+a mirror is available on the
 [Github Pages](
-  https://themartiancompany.github.io/aspe-man).
+  https://themartiancompany.github.io/aspe-man)
+of The Martian Company's manuals' source code
+Github mirror on
+[`themartiancompany/aspe-man`].
 
 ## Installation
 
@@ -48,7 +53,7 @@ make \
 The `aspe` program is part of the uncensorable
 and undeletable
 [Ur](
-  https://github.com/themartiancompany/ur)
+  https://ur.humaninstrumentalityproject.org)
 user repository and application store as
 `aspe`.
 The source code is published on the
@@ -85,5 +90,6 @@ npm \
 
 ## License
 
-These manuals are released by Pellegrino Prevete under the terms
-of the GNU Affero General Public License version 3.
+These manuals are released by Pellegrino Prevete under the terms of the
+[GNU Affero General Public License version 3](
+  COPYING).
